@@ -1,0 +1,16 @@
+body{
+    background-color: beige;
+}
+h1{
+    font-weight: bold;
+}
+p{
+    font-family: 'Times New Roman', Times, serif;
+}
+.card{
+    border-radius: 12px;
+}
+input[readonly]{
+    background-color:antiquewhite;
+    font-weight: bold;
+}
